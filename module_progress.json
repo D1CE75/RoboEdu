@@ -1,0 +1,154 @@
+{
+  "диас": {
+    "basics": {
+      "completed": 1,
+      "total": 4
+    },
+    "sensors": {
+      "completed": 0,
+      "total": 1
+    },
+    "navigation": {
+      "completed": 1,
+      "total": 1
+    },
+    "line": {
+      "completed": 1,
+      "total": 1
+    },
+    "vacuum": {
+      "completed": 0,
+      "total": 1
+    },
+    "slam": {
+      "completed": 0,
+      "total": 1
+    }
+  },
+  "USERNAME": {
+    "basics": {
+      "completed": 0,
+      "total": 5
+    },
+    "sensors": {
+      "completed": 1,
+      "total": 5
+    },
+    "navigation": {
+      "completed": 0,
+      "total": 3
+    },
+    "line": {
+      "completed": 0,
+      "total": 3
+    },
+    "vacuum": {
+      "completed": 0,
+      "total": 1
+    }
+  },
+  "mara": {
+    "basics": {
+      "completed": 0,
+      "total": 5
+    },
+    "sensors": {
+      "completed": 0,
+      "total": 1
+    },
+    "navigation": {
+      "completed": 0,
+      "total": 1
+    },
+    "line": {
+      "completed": 0,
+      "total": 3
+    },
+    "slam": {
+      "completed": 0,
+      "total": 1
+    },
+    "vacuum": {
+      "completed": 0,
+      "total": 1
+    }
+  },
+  "ramazan": {
+    "basics": {
+      "completed": 0,
+      "total": 5
+    },
+    "sensors": {
+      "completed": 0,
+      "total": 5
+    },
+    "navigation": {
+      "completed": 0,
+      "total": 3
+    },
+    "line": {
+      "completed": 0,
+      "total": 3
+    },
+    "slam": {
+      "completed": 0,
+      "total": 1
+    },
+    "vacuum": {
+      "completed": 0,
+      "total": 1
+    }
+  },
+  "555": {
+    "basics": {
+      "completed": 0,
+      "total": 5
+    },
+    "sensors": {
+      "completed": 0,
+      "total": 5
+    },
+    "navigation": {
+      "completed": 0,
+      "total": 3
+    },
+    "line": {
+      "completed": 0,
+      "total": 3
+    },
+    "slam": {
+      "completed": 0,
+      "total": 1
+    },
+    "vacuum": {
+      "completed": 0,
+      "total": 1
+    }
+  },
+  "1111111": {
+    "basics": {
+      "completed": 0,
+      "total": 5
+    },
+    "sensors": {
+      "completed": 0,
+      "total": 5
+    },
+    "navigation": {
+      "completed": 0,
+      "total": 3
+    },
+    "line": {
+      "completed": 0,
+      "total": 3
+    },
+    "slam": {
+      "completed": 0,
+      "total": 1
+    },
+    "vacuum": {
+      "completed": 0,
+      "total": 1
+    }
+  }
+}
